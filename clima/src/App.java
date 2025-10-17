@@ -13,7 +13,7 @@ public class App {
                 return;
             }
 
-            String op = opcion.toLowerCase();  // Convertimos a minúsculas para comparar
+            String op = opcion.toLowerCase();  
 
             if (op.equals("horas") || op.equals("segundos")) {
                 System.out.println("Has elegido la opción: " + op);
